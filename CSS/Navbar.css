@@ -1,0 +1,25 @@
+.nav {
+    height: 50px;
+    background-color: black;
+    padding-top: 10px;
+}
+input {
+    height: 25px;
+}
+
+#butt {
+    height: 30px;
+}
+.jhatu {
+    margin-left: 40px;
+    margin-right: 40px;
+}
+#lol {
+    color: aqua;
+    text-decoration: none;
+    margin: 0px 165px;
+}
+.al {
+    color: orange;
+    text-decoration: none;
+}

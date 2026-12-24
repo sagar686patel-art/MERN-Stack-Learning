@@ -1,0 +1,28 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    background-color: black;
+    justify-content: center;
+}
+.container{
+
+    display: flex;
+    height: 800px;
+    width: 800px;
+    flex-wrap: wrap;
+}
+.white
+{
+    background: linear-gradient( to bottom,   aqua , yellow);
+    height: 100px;
+    width: 100px;
+}
+.black{
+    background: radial-gradient( circle,   red , blue);
+    height: 100px;
+    width: 100px;
+}

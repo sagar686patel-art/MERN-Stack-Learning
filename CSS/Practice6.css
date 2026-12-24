@@ -1,0 +1,30 @@
+#container {
+    /* display: flex;
+    justify-content: space-around; */
+    position: relative;
+    height: 50px;
+
+    
+}
+#container::before {
+    content: '';
+    background-image: url("../Images/pubg.jpg");
+    background-size: contain;
+    position: absolute;
+    opacity: 0.4;
+    inset: 0px;
+}
+ul {
+    display: flex;
+    justify-content: space-between;
+}
+li {
+    list-style: none;
+    font-size: 30px;
+    position: relative;
+    z-index: 12;
+}
+
+.tag {
+    color: black;
+}

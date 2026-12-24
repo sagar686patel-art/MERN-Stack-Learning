@@ -1,0 +1,17 @@
+.one {
+    height: 100px;
+    width: 600px;
+    background-color: aqua;
+}
+
+.two {
+    height: 300px;
+    width: 600px;
+    background-color: teal;
+    display: none;
+}
+
+.one:hover + .two{
+    display: block;
+}
+

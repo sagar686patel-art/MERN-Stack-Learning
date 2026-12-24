@@ -1,0 +1,35 @@
+#box {
+    background-color: aqua;
+    text-align: center;
+    text-decoration: underline;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.heading {
+    color: blue;
+    text-align: right;
+    font-weight: 700;
+    font-family: cursive;
+}
+
+#butt {
+    background-color: rgb(217, 227, 217);
+    font-size: 50px;
+}
+#para {
+    line-height: 40px;
+    text-transform: capitalize;
+}
+
+#head-ing {
+    text-align: center;
+    text-transform: capitalize;
+}
+
+#outer {
+    font-size: 25px;
+}
+
+#inner {
+    font-size: 10px;
+}

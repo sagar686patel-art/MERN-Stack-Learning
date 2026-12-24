@@ -1,0 +1,530 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --red: #e50914;
+    --dark: #181818;
+    --gray: #2d2d2d;
+    --text-gray: #b3b3b3;
+}
+
+html {
+    background: #000;
+}
+
+body {
+    min-width: 320px;
+    background: #000;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+/* Hero */
+.hero {
+    position: relative;
+    min-height: 700px;
+    background:
+        linear-gradient(180deg, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.35) 45%, rgba(0, 0, 0, 0.85) 100%),
+        url("../Images/bg.jpg") center 35% / cover no-repeat;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 8px;
+    background: linear-gradient(90deg, transparent 0%, #e50914 20%, #b40a2a 50%, #e50914 80%, transparent 100%);
+    border-radius: 50% 50% 0 0;
+    opacity: 0.9;
+}
+
+.navbar {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    height: 88px;
+    margin: 0 auto;
+    padding: 20px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: block;
+}
+
+.logo {
+    width: 148px;
+    height: auto;
+    filter: brightness(0) saturate(100%) invert(20%) sepia(99%) saturate(7497%)
+        hue-rotate(352deg) brightness(90%) contrast(118%);
+}
+
+.nav-actions,
+.language-select,
+.sign-in {
+    display: flex;
+    align-items: center;
+}
+
+.nav-actions {
+    gap: 12px;
+}
+
+.language-select select,
+.footer-language select {
+    height: 36px;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 4px;
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    padding: 0 28px 0 10px;
+    font-size: 15px;
+}
+
+.sign-in {
+    height: 36px;
+    border-radius: 4px;
+    background: var(--red);
+    padding: 0 16px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.sign-in:hover {
+    background: #c11119;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 130px 24px 80px;
+    text-align: center;
+}
+
+.hero-content h1 {
+    max-width: 650px;
+    margin: 0 auto 18px;
+    font-size: clamp(40px, 5vw, 64px);
+    line-height: 1.05;
+    font-weight: 900;
+    text-shadow: 0 2px 15px rgba(0, 0, 0, 0.5);
+}
+
+.hero-subtitle {
+    margin-bottom: 18px;
+    font-size: clamp(18px, 2.2vw, 24px);
+    font-weight: 700;
+}
+
+.hero-description,
+.signup-section > p {
+    margin-bottom: 18px;
+    font-size: 17px;
+}
+
+.email-form {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.email-form input {
+    width: 390px;
+    max-width: 100%;
+    height: 56px;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 4px;
+    background: rgba(22, 22, 22, 0.75);
+    color: #fff;
+    padding: 0 16px;
+    font-size: 16px;
+}
+
+.email-form input::placeholder {
+    color: #c3c3c3;
+}
+
+.email-form input:focus {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+}
+
+.email-form button {
+    height: 56px;
+    border: 0;
+    border-radius: 4px;
+    background: var(--red);
+    color: #fff;
+    padding: 0 24px;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.email-form button:hover {
+    background: #c11119;
+}
+
+main {
+    overflow: hidden;
+}
+
+.trending-section,
+.reasons-section,
+.faq-section,
+.signup-section,
+.footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+.trending-section,
+.reasons-section,
+.faq-section {
+    padding-top: 52px;
+}
+
+.trending-section h2,
+.reasons-section h2,
+.faq-section h2 {
+    margin-bottom: 18px;
+    font-size: 28px;
+}
+
+/* Trending cards */
+.trending-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 28px;
+    padding: 12px 18px 20px;
+}
+
+.trending-card {
+    position: relative;
+    min-width: 0;
+}
+
+.trending-card img {
+    width: 100%;
+    height: 250px;
+    border-radius: 8px;
+    object-fit: cover;
+    transition: transform 180ms ease;
+}
+
+.trending-card:hover img {
+    transform: scale(1.04);
+}
+
+.rank {
+    position: absolute;
+    z-index: 2;
+    left: -16px;
+    bottom: -8px;
+    color: #000;
+    font-size: 76px;
+    line-height: 1;
+    font-weight: 900;
+    text-shadow:
+        -2px -2px 0 #fff,
+        2px -2px 0 #fff,
+        -2px 2px 0 #fff,
+        2px 2px 0 #fff;
+}
+
+/* Reasons */
+.reason-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.reason-card {
+    min-height: 260px;
+    border-radius: 18px;
+    background:
+        linear-gradient(145deg, rgba(34, 34, 74, 0.95), rgba(25, 18, 42, 0.95));
+    padding: 26px 22px;
+}
+
+.reason-card h3 {
+    margin-bottom: 14px;
+    font-size: 22px;
+    line-height: 1.25;
+}
+
+.reason-card p {
+    color: #c5c5ce;
+    line-height: 1.45;
+}
+
+/* FAQ */
+.faq-list {
+    display: grid;
+    gap: 8px;
+}
+
+.faq-list details {
+    background: var(--gray);
+    transition: background 180ms ease;
+}
+
+.faq-list details:hover,
+.faq-list details[open] {
+    background: #414141;
+}
+
+.faq-list summary {
+    position: relative;
+    min-height: 84px;
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 20px 72px 20px 24px;
+    font-size: 22px;
+}
+
+.faq-list summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-list summary::after {
+    content: "+";
+    position: absolute;
+    right: 24px;
+    font-size: 42px;
+    font-weight: 200;
+}
+
+.faq-list details[open] summary::after {
+    content: "×";
+}
+
+.faq-list details p {
+    border-top: 1px solid #000;
+    padding: 24px;
+    font-size: 20px;
+    line-height: 1.45;
+}
+
+/* Final signup */
+.signup-section {
+    padding-top: 64px;
+    padding-bottom: 64px;
+    text-align: center;
+}
+
+/* Footer */
+.footer {
+    padding-top: 40px;
+    padding-bottom: 48px;
+    color: var(--text-gray);
+    font-size: 14px;
+}
+
+.contact {
+    margin-bottom: 28px;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px 18px;
+    margin-bottom: 28px;
+}
+
+.footer-links a {
+    text-decoration: underline;
+}
+
+.footer-language {
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.country {
+    font-size: 14px;
+}
+
+@media (max-width: 960px) {
+    .trending-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .trending-card:nth-child(n+4) {
+        display: none;
+    }
+
+    .reason-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reason-card {
+        min-height: 220px;
+    }
+}
+
+@media (max-width: 640px) {
+    .hero {
+        min-height: 620px;
+    }
+
+    .navbar {
+        height: 72px;
+        padding: 14px 16px;
+    }
+
+    .logo {
+        width: 100px;
+    }
+
+    .language-select select {
+        width: 54px;
+        padding: 0 8px;
+        text-indent: -9999px;
+    }
+
+    .sign-in {
+        height: 32px;
+        padding: 0 12px;
+        font-size: 13px;
+    }
+
+    .hero-content {
+        padding: 115px 16px 60px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-subtitle {
+        font-size: 18px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .email-form {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .email-form input,
+    .email-form button {
+        width: 100%;
+    }
+
+    .email-form button {
+        height: 48px;
+        font-size: 17px;
+    }
+
+    .trending-section,
+    .reasons-section,
+    .faq-section,
+    .signup-section,
+    .footer {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .trending-section,
+    .reasons-section,
+    .faq-section {
+        padding-top: 36px;
+    }
+
+    .trending-section h2,
+    .reasons-section h2,
+    .faq-section h2 {
+        font-size: 22px;
+    }
+
+    .trending-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+        padding: 8px 10px 18px;
+    }
+
+    .trending-card:nth-child(n+5) {
+        display: none;
+    }
+
+    .trending-card img {
+        height: 210px;
+    }
+
+    .rank {
+        left: -8px;
+        font-size: 58px;
+    }
+
+    .reason-list {
+        grid-template-columns: 1fr;
+    }
+
+    .reason-card {
+        min-height: 180px;
+    }
+
+    .faq-list summary {
+        min-height: 72px;
+        padding: 16px 58px 16px 18px;
+        font-size: 18px;
+    }
+
+    .faq-list summary::after {
+        right: 18px;
+        font-size: 32px;
+    }
+
+    .faq-list details p {
+        padding: 18px;
+        font-size: 17px;
+    }
+
+    .signup-section {
+        padding-top: 48px;
+        padding-bottom: 48px;
+    }
+
+    .signup-section > p {
+        line-height: 1.5;
+    }
+
+    .footer-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

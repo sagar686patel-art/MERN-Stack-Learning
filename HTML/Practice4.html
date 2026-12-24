@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/Practice4.css">
+    <style>
+        .queries {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+
+        .had {
+            padding: 25px;
+            color: white;
+            border: 2px solid black;
+            background-color: rgb(61, 60, 60);
+            width: 90vw;
+            font-size: 42px;
+        }
+
+        .queries div {
+            padding: 22px;
+            color: white;
+            border: 2px solid gray;
+            background-color: black;
+            font-size: 28px;
+            margin: 3px 0;
+            width: 40vw;
+
+        }
+
+        .queries div:hover {
+            /* transform: scaleX(1.5); */
+            transform: scale(1.3);
+            /* transform: scaleX(2); */
+            transition-duration: 3s;
+        }
+
+        .same:hover {
+            background-color: cyan;
+            color: black;
+            cursor: pointer;
+        }
+
+        .box1, .box2, .box3 {
+            /* animation-name: myanime; */
+            animation: myanime 2s linear 2s infinite alternate;
+            /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+        }
+        @keyframes myanime {
+            from{
+                transform: rotate(0deg) scale(0, 0);
+            }
+            to {
+                transform: rotate(360deg) scale(2, 2);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="up">
+            <a class="uper" href="ww.google.com">amazon.in</a>
+            <a class="Head hea" href="ww.google.com">Home</a>
+            <a class="Head hea" href="ww.google.com">Account</a>
+            <a class="Head hea" href="ww.google.com">Orders</a>
+            <input class="inpu" type="text" placeholder="Enter to Search : ">
+            <button class="click">Gulululu</button>
+        </div>
+    </header>
+
+    <div class="content">
+        <div class="Box box1">Box 1</div>
+        <div class="Box box2">Box 2</div>
+        <div class="Box box3">Box 3</div>
+    </div>
+
+    <div class="queries">
+        <h1 class="same had">FAQ</h1>
+        <div class="same div4">Hover And See</div>
+        <div class="same same3 div1 ">Mu Me Loge?</div>
+        <div class="same same3 div2">Choco Bar Khaoge?</div>
+        <div class="same same3 div3">Kya Aap Bhi Lete-Lete Din Ke Hazaron Kamana Chahte H ? </div>
+
+    </div>
+
+    <footer class="foot">CopyRights Reserved. Choco le le . ^_^ </footer>
+
+</body>
+
+</html>

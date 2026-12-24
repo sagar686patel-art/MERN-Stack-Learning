@@ -1,0 +1,54 @@
+.up {
+    background-color: black;
+    height: 50px;
+    font-size: 20px;
+    padding-top: 15px;
+    margin: 30px;
+}
+
+.Head {
+    color: aqua;
+    margin: 10vw;
+}
+
+.uper {
+    color: orange;
+}
+
+.Box {
+    height: 100px;
+    width: 100px;
+    border-radius: 10px;
+    margin: 30px;
+    opacity: 0.5;
+    display: inline-block;
+}
+
+.box1 {
+    background-color: green;
+    border: 2px black solid;
+    right: 20px;
+    position: absolute;
+}
+
+.box2 {
+    background-color: red;
+    border: 2px aqua solid;
+}
+
+.box3 {
+    background-color: brown;
+    border: 2px solid black;
+}
+
+.foot {
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+    height: 50px;
+    font-size: 30px;
+}
+
+.content {
+    height: 700px;
+}

@@ -1,0 +1,13 @@
+.gullu {
+    height: 200px;
+    width: 200px;
+    background-image: url("../Images/Perfume.avif");
+    background-size: contain;
+    position: fixed;
+    right: 0;
+}
+
+p {
+    overflow:scroll;
+    width: 500px;
+}

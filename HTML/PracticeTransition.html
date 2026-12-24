@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            position: relative;
+            height: 80vh;
+            width: 70vw;
+            background-color: aqua;
+        }
+        .ball {
+            height: 10vh;
+            width: 10vh;
+            border-radius: 50%;
+            background-image: url(../Images/sf2.webp);
+            background-size: cover;
+            position: absolute;
+            top: calc(50% - 5vh);
+            left: calc(50% - 5vh);
+
+            /* animation-name: my; */
+             /* transition: property duration timing-function delay; */
+            /* transform: rotate(360deg); */
+            animation: my 3s linear 1s infinite;
+            
+        }
+        @keyframes my {
+            from {
+                transform: rotate(0deg) translateX(15vh);
+            }
+            to {
+                transform: rotate(360deg) translateX(15vh);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="ball"></div>
+    </div>
+</body>
+</html>
